@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Talat Waheed 👋
 
-<!--
-**TalatWaheed/TalatWaheed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer | Python Developer | AI Builder | Technical Writer
 
-Here are some ideas to get you started:
+🚀 Building:
+- AI Agents
+- MCP Servers
+- Python Automation Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📝 Writing:
+- AI
+- Productivity
+- Self Improvement
+
+🌱 Learning:
+- LangGraph
+- Multi-Agent Systems
+- MCP Architecture
+
+📫 Connect:
+Medium: https://medium.com/@talatwaheed
+YouTube: https://www.youtube.com/@talatwaheed
+LinkedIn: 
