@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talat Waheed | Portfolio</title>
+    <meta name="description" content="Portfolio of Talat Waheed showcasing software engineering and development videos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    
+    <header>
+        <div class="header-container">
+            <div class="profile-section">
+                <img src="https://unavatar.io/youtube/talatwaheed?fallback=https://avatars.githubusercontent.com/u/1?v=4" alt="Talat Waheed Profile" class="profile-pic" id="profile-pic">
+                <div class="profile-info">
+                    <h1>Talat Waheed</h1>
+                    <p class="bio">I'm a Software Engineer with a background in Quality Assurance. I thrive in new environments and love connecting with the world around me. When I'm not coding, you can find me reading, sketching, or discovering new music.</p>
+                </div>
+            </div>
+            <div class="actions">
+                <a href="https://github.com/TalatWaheed" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://medium.com/@talatwaheed" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-medium"></i> Medium</a>
+                <a href="https://www.youtube.com/@talatwaheed" target="_blank" class="btn btn-primary"><i class="fa-brands fa-youtube"></i> Subscribe</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="videos-section">
+            <div class="section-header">
+                <h2>YouTube Videos</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div id="youtube-grid" class="video-grid">
+                <!-- Videos will be dynamically injected here -->
+                <div class="loader-container" id="yt-loader">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="videos-section" style="margin-top: 4rem;">
+            <div class="section-header">
+                <h2>Medium Articles</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div id="medium-grid" class="video-grid">
+                <!-- Articles will be dynamically injected here -->
+                <div class="loader-container" id="medium-loader">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Talat Waheed. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
